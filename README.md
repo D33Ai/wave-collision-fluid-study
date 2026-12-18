@@ -4,6 +4,10 @@
 
 A five-second three-dimensional free-surface fluid study of equal opposing waves approaching over mirrored rising bathymetry. The computed collision produces an upward central liquid sheet, followed by collapse and returning flow. Fluorescent surface colors show sampled local fluid speed on one fixed physical scale.
 
+[![Wave collision study preview](Wave-Collision-Study-Preview.png)](Wave-Collision-Study-HD.mp4)
+
+[Watch the five-second replay (MP4)](Wave-Collision-Study-HD.mp4) · [Inspect the measured response](Wave-Collision-Response.png)
+
 ## Measured result
 
 - 151 native states at 30 Hz, spanning 5.00 seconds.
